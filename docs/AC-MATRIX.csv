@@ -1,0 +1,14 @@
+ac,requirement_verbatim,artifact,evidence,unit_test_cases,verdict
+1,"面板截图中四个图表均可见且带数值标签",src/features/sop-dashboard/SopDashboardPanel.tsx + TemplateTable.tsx + TimeoutStepsChart.tsx + WeeklyTrendChart.tsx + RoleExecutionChart.tsx,docs/shots/ac1-panel-normal.png + docs/checks/chart-labels.json,tests/panel.test.tsx (10 cases),matched
+2,"点击步骤条形跳转的 URL 带模板与步骤参数（单元测试）",src/features/sop-dashboard/TimeoutStepsChart.tsx + types.ts:buildMonitorPath,docs/checks/vitest-results.json + docs/shots/ac2-drilldown-monitor.png,tests/drilldown.test.tsx (7 cases),matched
+3,"空数据时显示空态而不是空白图表（截图）",src/features/sop-dashboard/EmptyState.tsx,docs/shots/ac3-panel-empty.png + docs/checks/chart-labels.json (svg_count=0),tests/panel.test.tsx (4 empty-state cases),matched
+
+# measured values (2026-11-28)
+metric,value,log
+test_files,2,docs/checks/npm-test.log
+test_cases,17 passed / 0 failed,docs/checks/vitest-results.json
+tsc_noEmit_exit,0,docs/checks/tsc.log
+vite_build_exit,0,docs/checks/build.log
+bundle_js,675.89 kB (gzip 206.98 kB),docs/checks/build.log
+screenshots,3,docs/shots/
+console_errors_during_capture,0,docs/checks/chart-labels.json

@@ -21,7 +21,7 @@
 
 **不需要**：后端服务、数据库、Redis、任何 API key、任何环境变量。面板数据来自 `src/features/sop-dashboard/mockData.ts`，不发任何网络请求，也不引入任何向境外发送数据的第三方 SDK（图表全部为手写 SVG，未使用 ECharts / AntV / Chart.js）。
 
-**仅重新生成截图时才额外需要** Python 3.11+ 与 Python 版 Playwright（`pip install playwright && playwright install chromium`）。三张截图已提交在 `docs/shots/`，**查看交付证据不需要装 Python 与浏览器**。
+**仅重新生成截图时才额外需要** Python 3.11+ 与 Python 版 Playwright（实测 Python 3.11.9 + Playwright 1.64.1，`pip install playwright && playwright install chromium`）。三张截图已提交在 `docs/shots/`，**查看交付证据不需要装 Python 与浏览器**。
 
 ```bash
 npm install          # 206 packages，约 1 分钟
