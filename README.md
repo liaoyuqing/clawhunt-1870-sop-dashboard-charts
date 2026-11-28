@@ -21,6 +21,8 @@
 
 **不需要**：后端服务、数据库、Redis、任何 API key、任何环境变量。面板数据来自 `src/features/sop-dashboard/mockData.ts`，不发任何网络请求，也不引入任何向境外发送数据的第三方 SDK（图表全部为手写 SVG，未使用 ECharts / AntV / Chart.js）。
 
+**仅重新生成截图时才额外需要** Python 3.11+ 与 Python 版 Playwright（`pip install playwright && playwright install chromium`）。三张截图已提交在 `docs/shots/`，**查看交付证据不需要装 Python 与浏览器**。
+
 ```bash
 npm install          # 206 packages，约 1 分钟
 npm run dev          # Vite dev server -> http://localhost:5173/dashboard/sop
@@ -64,7 +66,7 @@ npm test                                  # 17 passed，JSON 报告写 docs/chec
 npx tsc --noEmit                          # 退出码 0
 npx vite build                            # 退出码 0，日志 docs/checks/build.log
 npx vite preview --port 4173 &            # 另起终端
-python scripts/shots.py http://localhost:4173   # 三张截图 + 标签抓取
+python scripts/shots.py http://localhost:4173   # 可选：重建三张截图 + 标签抓取（需 Python + Playwright）
 ```
 
 - `docs/shots/ac1-panel-normal.png` — 正常数据态整页（四个图表 + 全部数值标签）
