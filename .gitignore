@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+docs/checks/vitest-results.json.tmp
+
+.vite/
+coverage/
